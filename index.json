@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-30T17:31:41+08:00",
+  "generated": "2026-11-30T17:36:32+08:00",
   "packages": [
     {
       "id": "mypaste.format-go",
@@ -269,11 +269,11 @@
     {
       "id": "com.mypaste.timestamp",
       "name": "时间戳",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "kind": "ui",
       "description": "把日期、时间或 Unix 时间戳换算成多种格式：本地时间、UTC、ISO 8601、RFC 2822、Unix 秒/毫秒、星期、ISO 周与多个时区，可逐项复制。页面里直接输入或粘贴就能换算；设置 › 时间戳打开同一个页面，剪切坞里按 Ctrl+Alt+T 也会打开它并带上当前条目。内容无法识别时说明原因。全部在本机计算，不联网。",
-      "fileName": "com.mypaste.timestamp-1.1.0.mypaste-plugin",
-      "sha256": "16b797e55dd0fc4f39492e3a569a2c8889fd3da5f2ab779b1c981b094c1aa2d4",
+      "fileName": "com.mypaste.timestamp-1.1.1.mypaste-plugin",
+      "sha256": "5994204d66269648fc9a49627a9ce6aa0e3ddacd49b31640fca7663eb08214d9",
       "runtimeProtocol": 0,
       "repository": "https://github.com/mypaste/com.mypaste.timestamp"
     },
