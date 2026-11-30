@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-11-30T17:36:32+08:00",
+  "generated": "2026-11-30T17:50:35+08:00",
   "packages": [
-    {
-      "id": "mypaste.format-go",
-      "name": "Go Format",
-      "version": "3.0.2",
-      "kind": "command",
-      "description": "使用本机可用工具格式化 Go；依赖缺失或语法错误时保留原文。",
-      "fileName": "mypaste.format-go-3.0.2.mypaste-plugin",
-      "sha256": "b17f3eb8760391841241a7321d58971fb16be687d3ea166bfc321d7cd4c33269",
-      "runtimeProtocol": 2,
-      "repository": "https://github.com/mypaste/mypaste.format-go"
-    },
     {
       "id": "com.mypaste.hoppscotch",
       "name": "Hoppscotch 本地",
@@ -36,28 +25,6 @@
       "repository": "https://github.com/mypaste/com.mypaste.hosts"
     },
     {
-      "id": "mypaste.format-html",
-      "name": "Html Format",
-      "version": "3.0.2",
-      "kind": "command",
-      "description": "使用本机可用工具格式化 Html；依赖缺失或语法错误时保留原文。",
-      "fileName": "mypaste.format-html-3.0.2.mypaste-plugin",
-      "sha256": "c4ac98a4819f1e0c39e77a925742e1638ff099b10be8d85dbc4b8099cf5e1566",
-      "runtimeProtocol": 2,
-      "repository": "https://github.com/mypaste/mypaste.format-html"
-    },
-    {
-      "id": "mypaste.format-json",
-      "name": "JSON Format",
-      "version": "3.0.2",
-      "kind": "command",
-      "description": "使用本机 Python 标准库保守格式化 JSON；缩进可在扩展设置里调整，失败时保留原文。",
-      "fileName": "mypaste.format-json-3.0.2.mypaste-plugin",
-      "sha256": "08a0d40e59c8eef8c5a022862095c6b03ed858a6d532b1fda65dfee30e8c05b1",
-      "runtimeProtocol": 2,
-      "repository": "https://github.com/mypaste/mypaste.format-json"
-    },
-    {
       "id": "com.mypaste.json",
       "name": "JSON 编辑器",
       "version": "3.11.7",
@@ -67,50 +34,6 @@
       "sha256": "9fe972c7f64f12491806b119c341316f92d4e7f75874061ae98fc8753c03de19",
       "runtimeProtocol": 0,
       "repository": "https://github.com/mypaste/com.mypaste.json"
-    },
-    {
-      "id": "mypaste.format-javascript",
-      "name": "JavaScript Format",
-      "version": "3.0.2",
-      "kind": "command",
-      "description": "使用本机可用工具格式化 JavaScript；依赖缺失或语法错误时保留原文。",
-      "fileName": "mypaste.format-javascript-3.0.2.mypaste-plugin",
-      "sha256": "be6bf85b71ca6f2a8bc36ee44e4b99c72d4065dd40e26bebd6373852fc5cff9a",
-      "runtimeProtocol": 2,
-      "repository": "https://github.com/mypaste/mypaste.format-javascript"
-    },
-    {
-      "id": "mypaste.format-php",
-      "name": "Php Format",
-      "version": "3.0.2",
-      "kind": "command",
-      "description": "使用本机可用工具格式化 Php；依赖缺失或语法错误时保留原文。",
-      "fileName": "mypaste.format-php-3.0.2.mypaste-plugin",
-      "sha256": "aa599f319c63cf74b49b02ad75a606887736d5bd4d33354ff95667258b3aa072",
-      "runtimeProtocol": 2,
-      "repository": "https://github.com/mypaste/mypaste.format-php"
-    },
-    {
-      "id": "mypaste.format-python",
-      "name": "Python Format",
-      "version": "3.0.2",
-      "kind": "command",
-      "description": "使用本机可用工具格式化 Python；依赖缺失或语法错误时保留原文。",
-      "fileName": "mypaste.format-python-3.0.2.mypaste-plugin",
-      "sha256": "369fbc3ed591d7e981453f7f5a783bcc8f06821c54727ce9f3796ad3f2ca71b1",
-      "runtimeProtocol": 2,
-      "repository": "https://github.com/mypaste/mypaste.format-python"
-    },
-    {
-      "id": "mypaste.format-rust",
-      "name": "Rust Format",
-      "version": "3.0.2",
-      "kind": "command",
-      "description": "使用本机可用工具格式化 Rust；依赖缺失或语法错误时保留原文。",
-      "fileName": "mypaste.format-rust-3.0.2.mypaste-plugin",
-      "sha256": "ed1f1d401bbd08e7581c22d37647f56a3582b56f58f82865d1a75bd45d8c1b3a",
-      "runtimeProtocol": 2,
-      "repository": "https://github.com/mypaste/mypaste.format-rust"
     },
     {
       "id": "com.mypaste.sync",
@@ -133,17 +56,6 @@
       "sha256": "823307130146131d7d77b9b148e6455a713cf1cf77750dcc6effe12959d0cc02",
       "runtimeProtocol": 0,
       "repository": "https://github.com/mypaste/com.mypaste.sql"
-    },
-    {
-      "id": "mypaste.format-typescript",
-      "name": "TypeScript Format",
-      "version": "3.0.2",
-      "kind": "command",
-      "description": "使用本机可用工具格式化 TypeScript；依赖缺失或语法错误时保留原文。",
-      "fileName": "mypaste.format-typescript-3.0.2.mypaste-plugin",
-      "sha256": "e5fc9a5e16cf1d120d1f253631cc149a93b26dc655e9204ada8b96bcab0678ad",
-      "runtimeProtocol": 2,
-      "repository": "https://github.com/mypaste/mypaste.format-typescript"
     },
     {
       "id": "com.mypaste.url-tool",
