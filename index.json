@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-01T10:27:35+08:00",
+  "generated": "2026-12-01T10:45:51+08:00",
   "packages": [
     {
       "id": "com.mypaste.hoppscotch",
@@ -214,11 +214,11 @@
     {
       "id": "com.mypaste.translate",
       "name": "翻译对照",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "kind": "ui",
-      "description": "把一条外文条目排成对照阅读：每段原文下方给出译文并保留段落；点单词弹出释义卡片。服务在顶部切换：Google（translate.googleapis.com）、MyMemory（api.mymemory.translated.net）、Bilibili、DeepSeek（api.deepseek.com）、OpenAI 与 Claude 兼容；音标与词性从有道词典（dict.youdao.com）补齐。设置 › 翻译对照打开同一页面，也可直接粘贴文字；剪切坞里按 Ctrl+Alt+L 带当前条目打开。原文只按段发往所选服务，结果只留在本页。",
-      "fileName": "com.mypaste.translate-1.7.0.mypaste-plugin",
-      "sha256": "acd8ec8cbf941a3be42e224950cc23378ab5e2ab81473eaffc7c22f3b4d5e71b",
+      "description": "把一条外文条目排成左右对照：原文在左、译文在右并保留段落；点单词弹出释义卡片。服务在顶部切换：Google（translate.googleapis.com）、MyMemory（api.mymemory.translated.net）、Bilibili、DeepSeek（api.deepseek.com）、OpenAI 与 Claude 兼容；音标与词性从有道词典（dict.youdao.com）补齐。设置 › 翻译对照打开同一页面，也可直接粘贴文字；剪切坞里按 Ctrl+Alt+L 直接打开这个独立页面。原文只按段发往所选服务，结果只留在本页。",
+      "fileName": "com.mypaste.translate-1.7.1.mypaste-plugin",
+      "sha256": "b52a5da417cf0a9f879753bc14c27cb288a1ffe40bfd03ccf2d623399b50b0b4",
       "runtimeProtocol": 2,
       "repository": "https://github.com/mypaste/com.mypaste.translate"
     },
