@@ -60,11 +60,11 @@
     {
       "id": "com.mypaste.url-tool",
       "name": "URL 工具",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "kind": "ui",
       "description": "URL 编解码、链接解析、Base64、JWT 解码与 HTML／Unicode／JSON 转义，全部在本机完成，不联网；在剪切坞按 Ctrl+Alt+U 把当前记录开成独立窗口，复制走宿主剪贴板。",
-      "fileName": "com.mypaste.url-tool-1.0.0.mypaste-plugin",
-      "sha256": "bc5a7bcccfb867672863edb181ee859e741d65d908b9d8e72a1317f455ffb2a1",
+      "fileName": "com.mypaste.url-tool-1.0.1.mypaste-plugin",
+      "sha256": "5395d9f04c8ec9304eb3527a8e09084fbd6ea67754ed84aee7864c9bd32671cf",
       "runtimeProtocol": 0,
       "repository": "https://github.com/mypaste/com.mypaste.url-tool"
     },
